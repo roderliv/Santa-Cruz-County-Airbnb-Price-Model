@@ -1,0 +1,7 @@
+cat > .gitignore << 'EOF'
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
+venv/
+EOF
