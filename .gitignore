@@ -1,7 +1,16 @@
-cat > .gitignore << 'EOF'
-.ipynb_checkpoints/
-__pycache__/
+# Kaggle dataset (too big for GitHub, download it yourself)
+data/
+
+# API keys
+.env
+
+# Editor and system files
+*.code-workspace
 .DS_Store
-.venv/
+.vscode/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
 venv/
-EOF
